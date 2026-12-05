@@ -2,7 +2,8 @@
 
 import { useEffect } from "react";
 import NextVideo from "next-video";
-import { videos, type VideoKey } from "@/app/_lib/videos";
+import { videos } from "@/app/_lib/videos";
+import type { VideoKey } from "@/app/_lib/videos";
 
 export default function Video({ id, title }: { id: VideoKey; title?: string }) {
   useEffect(() => {
