@@ -1,0 +1,23 @@
+{
+  "status": "ready",
+  "originalFilePath": "videos/twitch-timestamp-tool-demo-3.mp4",
+  "provider": "mux",
+  "providerMetadata": {
+    "mux": {
+      "uploadId": "LwYP4197MbZrq1Q01WQNx7qgCZ1MoTfvXH00VXeS8ZR2w",
+      "assetId": "grwEuyK4zM01KWsQoESS0000QmfbUHgXg02mCeoPANtUFwI",
+      "playbackId": "XwcpWkcDV21gDEG9U8bARBHleQUkvFqDwERexJQ15xs"
+    }
+  },
+  "createdAt": 1796672601556,
+  "updatedAt": 1796672665035,
+  "size": 435088751,
+  "sources": [
+    {
+      "src": "https://stream.mux.com/XwcpWkcDV21gDEG9U8bARBHleQUkvFqDwERexJQ15xs.m3u8",
+      "type": "application/x-mpegURL"
+    }
+  ],
+  "poster": "https://image.mux.com/XwcpWkcDV21gDEG9U8bARBHleQUkvFqDwERexJQ15xs/thumbnail.webp",
+  "blurDataURL": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoQAAkAAQAcJaQAAucTeF+UAP7+XseG5lwCF+iJNjK3/M52S9AAAA=="
+}
