@@ -28,7 +28,7 @@ const jetbrains_mono = JetBrains_Mono({
   subsets: ["latin"],
 });
 
-const metadataImageSrc = "/images/raji-portrait-2.jpg";
+const metadataImageSrc = "/images/rajibul-islam.jpg";
 
 export const metadata: Metadata = {
   metadataBase: SITE_URL,
