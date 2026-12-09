@@ -39,9 +39,7 @@ export default function About() {
 
             <Paragraph>
               I'm a software developer who likes understanding how things work
-              and building things that are useful to people. I enjoy working
-              across the stack, from interfaces and application logic to
-              databases, deployment, and the systems underneath them.
+              and building things that are useful.
             </Paragraph>
 
             <Paragraph>
@@ -54,39 +52,41 @@ export default function About() {
             </Paragraph>
 
             <Paragraph>
-              That curiosity has stayed with me. These days, I'm interested in
-              much more than just learning another framework. I like exploring
-              foundational concepts and building small things to understand
-              them, whether that means experimenting with servers and protocols,
-              deployment, rendering, or other parts of computing that are
-              usually hidden underneath an application.
-            </Paragraph>
-
-            <Paragraph>
-              I've found that this kind of experimentation changes the way I see
-              software. The more I understand what is underneath the
-              abstractions, the more possibilities I see for things I could
-              build. And when those ideas are combined with good UX and
-              thoughtful design, software can become something that people
-              genuinely enjoy using.
+              That curiosity has stayed with me. These days, I'm focusing on
+              strengthening my programming fundamentals, improving my software
+              engineering practices and developer experience, and deepening my
+              understanding of computer science and the systems underlying the
+              abstractions we use every day. I've found that the more I
+              understand what is underneath the abstractions, the more
+              possibilities I see for things I could build.
             </Paragraph>
 
             <Paragraph>
               My experience so far is primarily with the JavaScript ecosystem:
               React, Next.js, Node.js, TypeScript, and Express.js. I've built
-              personal projects as well as long-term client software, including
-              Voccaria, a web application for a singing teacher that I've
-              continued developing and maintaining while working directly with
-              its founder.
+              personal projects as well as a freelance client software,
+              Voccaria.
             </Paragraph>
 
             <Paragraph>
-              I'm also expanding into C# and .NET, and exploring game
-              development with Godot and Unity. Game development interests me
-              not simply because I like games, but because it opens up an
-              entirely different world of programming. Systems, graphics,
-              physics, interaction, simulation, audio, and the possibility of
-              creating whole experiences rather than just applications.
+              I'm expanding into C# and .NET, ASP.NET, NestJS, because they are
+              some mature opiniated frameworks that would let me practice my
+              foundations, programming architecture, and let me focus on the
+              product layer and the business logic and won't make me wrestle
+              with the underlying plumbing.
+            </Paragraph>
+
+            <Paragraph>
+              I'm also interested in Game Development, hence why I'm choosing C#
+              over other mature backend frameworks of other languages, like
+              Django, Spring Boot, etc. I'm sure my ASP.NET and NestJS knowledge
+              will translate over to any other mature backend framework, if my
+              future job requires me to work with one. I'm learning game
+              development with Godot and Unity.It's my job search phase so my
+              focus is more towards backend development, but I will keep
+              learning game development as much as I can. I'm also interested in
+              3D creation with Blender, but it's limited to being a weekend
+              activity for now.
             </Paragraph>
 
             <Paragraph>
@@ -98,9 +98,7 @@ export default function About() {
               Singing is an important part of my life, and I want to keep
               developing as a singer while exploring voice acting and other
               forms of entertainment. I'm learning Japanese because I genuinely
-              enjoy the language, music, and culture. I'm also interested in 3D
-              creation, and in the many other things that become possible once I
-              have the skills to make them.
+              enjoy the language, music, and the culture.
             </Paragraph>
 
             <Paragraph>
@@ -122,15 +120,16 @@ export default function About() {
             </Paragraph>
 
             <Paragraph>
-              I also want it to be useful to people who might want to work with
-              me. A résumé can tell you what technologies I've used, but it
-              can't really show how I approach problems, what I choose to build,
-              or what I'm interested in becoming capable of.
+              I also want it to be useful to people, or reach people who might
+              want to work with me. A résumé can tell you what technologies I've
+              used, but my personal website can show you way more about how I
+              think, what I care about, and what I can do.
             </Paragraph>
 
             <Paragraph>
               So this site is both a record of what I've made and a place for
-              what comes next.
+              what comes next. And it can also adapt to my change of plans and
+              interests over time.
             </Paragraph>
           </div>
         </div>
