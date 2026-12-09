@@ -2,26 +2,24 @@
 
 const currentFocusData = {
   learning: [
+    <span key="backend-devlopment">
+      <strong>ASP.NET</strong>, and <strong>NestJS</strong>, because they are
+      some <strong>mature opiniated backend frameworks</strong> that would let
+      me practice my foundations, programming architecture, and let me focus on
+      the product layer and the business logic and won't make me wrestle with
+      the underlying plumbing.
+    </span>,
     <span key="cloud">
-      Learning Cloud (AWS, Cloudflare, Azure, GCP), DevOps, Systems Engineering
-      and Linux deeply. To be able to <strong>deploy anything</strong>, and with
-      much less cost (even zero-cost solutions) where a modern PaaS would charge
-      more. It's a really powerful capability! My background in full-stack and
-      the recent deeper backend focus gives me a solid foundation for it. I'll
-      be looking for <strong>DevOps and Cloud Engineering</strong>{" "}
-      opportunities, so preparing for that!
+      Learning Cloud, DevOps, Systems Engineering and Linux deeply. To be able
+      to <strong>deploy anything</strong>, and with much less cost (even
+      zero-cost solutions) where a modern PaaS would charge more. It's a really
+      powerful capability! My background in full-stack and the recent deeper
+      backend focus gives me a solid foundation for it. This layer of learning
+      happens when I have a project to deploy.
     </span>,
-    "Learning/understanding Cryptography in better depth. To become better equipped with security, to become more aware of how the software and digital things we use implement security. And identifying vulnerabilities and building more secure systems.",
-    "Exploring UNIX tools, shell scripting, and composable command-line utilities for building capable backend applications.",
-    <span key="webrtc">
-      Planning to learn <strong>WebRTC and Mediasoup</strong> because audio and
-      video streaming applications interest me. I'd love to build my own video
-      calling solution that can potentially offer a better experience for online
-      voice and singing education.
-    </span>,
-    "Game development with C#/.NET, Godot, and Unity. I also plan to learn Blender for 3D modeling.",
+    "Game development with C#/.NET and Godot. I also plan to learn Blender for 3D modeling.",
     <span key="japanese">
-      Japanese Language (日本語)
+      Japanese Language (日本語):
       <br />I want to improve my input and output in Japanese! I keep expanding
       my vocabulary, practicing them in output, learning through immersion,
       slowly getting my brain to start thinking in Japanese!
@@ -30,7 +28,6 @@ const currentFocusData = {
   ],
   building: [
     "This website: I'll be writing content, case studies of past projects, and overall improve the website as I encounter the needs for it.",
-    "Making a 2D platformer game — but wait... This is not a serious game project. It's for learning. I do want to make it entertaining and fun, but no promises. I won't be investing too much time into it, like a serious game would. It's either going to be with Godot or Unity. No promises on the timeline, think of it as me genuinely trying to learn by setting an exciting goal; you can expect it to take years.",
   ],
 };
 

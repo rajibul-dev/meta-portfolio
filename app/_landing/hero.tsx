@@ -19,8 +19,7 @@ export default function Hero() {
           <span>Hi, I'm Rajibul Islam.</span>
           <br />
           <span className="text-sand-500">
-            I build useful software and create things I hope people find
-            enjoyable.
+            I'm a software developer by profession, and a creator by curiosity.
           </span>
         </h1>
         <p
