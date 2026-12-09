@@ -27,7 +27,7 @@ export default function About() {
               </div>
 
               <figcaption className="mt-4 text-center font-mono text-xs text-sand-500">
-                Rajibul Islam - 2026
+                Rajibul Islam
               </figcaption>
             </figure>
           </div>

@@ -51,7 +51,7 @@ export default function Hero() {
       {/* any art portion or picture goes here */}
       <div>
         <Image
-          src="/images/rajibul-islam.jpg"
+          src="/images/raji-portrait-2.jpg"
           alt="Rajibul Islam"
           width={1000}
           height={1250}

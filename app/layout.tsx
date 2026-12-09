@@ -28,6 +28,8 @@ const jetbrains_mono = JetBrains_Mono({
   subsets: ["latin"],
 });
 
+const metadataImageSrc = "/images/raji-portrait-2.jpg";
+
 export const metadata: Metadata = {
   metadataBase: SITE_URL,
 
@@ -74,7 +76,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/images/rajibul-islam.jpg",
+        url: metadataImageSrc,
         alt: "Rajibul Islam",
       },
     ],
@@ -84,7 +86,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Raji ラジ — Rajibul Islam",
     description: METADATA_DESCRIPTION,
-    images: ["/images/rajibul-islam.jpg"],
+    images: [metadataImageSrc],
   },
 };
 
